@@ -1,6 +1,6 @@
 # InkRelay｜墨流
 
-**v0.0.16 · 流程 Skill · MIT**
+**v0.0.17 · 流程 Skill · MIT**
 
 本版整合六項原創方法：讀者入口、標題承諾、論證推進、素材角度、作者表達與行為驗證；長／短文按當前需要使用，不增加固定問卷、全篇重寫或製作批准關卡。封面預設改為模型主視覺加既有程式精確排字，當篇指定其他方法時沿用。
 
@@ -49,7 +49,7 @@
 
 具備讀取 `SKILL.md` 能力的 Agent 可使用本技能。Codex 可在目標專案的 `.agents/skills/` 發現技能；本機可用符號連結維持單一來源，也可在其他環境複製完整的 `skills/inkrelay/` 目錄。
 
-在目標專案根目錄執行以下指令，安裝 **v0.0.16**；若已有同名倉庫或技能，先確認既有內容，不覆寫或刪除：
+在目標專案根目錄執行以下指令，安裝 **v0.0.17**；若已有同名倉庫或技能，先確認既有內容，不覆寫或刪除：
 
 ```sh
 (
@@ -59,7 +59,7 @@
     printf '%s\n' '同名倉庫或技能已存在，請先確認，不覆寫。' >&2
     exit 1
   fi
-  git clone --branch v0.0.16 --depth 1 https://github.com/DylanChiang-Dev/inkrelay.git inkrelay
+  git clone --branch v0.0.17 --depth 1 https://github.com/DylanChiang-Dev/inkrelay.git inkrelay
   mkdir -p .agents/skills
   ln -s "$(pwd)/inkrelay/skills/inkrelay" .agents/skills/inkrelay
 )
@@ -128,7 +128,7 @@
 
 ## 驗證與迭代
 
-v0.0.16 的版本識別位於技能 frontmatter 與 Git tag；所有歷史 tag 保持不變，不建立 GitHub Release。技能入口在 [`skills/inkrelay/SKILL.md`](skills/inkrelay/SKILL.md)；視覺、製作與交付細節按需讀取 references。
+v0.0.17 的版本識別位於技能 frontmatter 與 Git tag；所有歷史 tag 保持不變，不建立 GitHub Release。技能入口在 [`skills/inkrelay/SKILL.md`](skills/inkrelay/SKILL.md)；視覺、製作與交付細節按需讀取 references。
 
 v0.0.9 保留 60 種人工流程走查的歷史紀錄，詳見 [走查紀錄](tests/scenarios.md)；它們不是獨立模型行為評測。更新時按 [行為驗證](tests/evaluation.md) 分離執行者與評估者，保留基準／候選、留出與回歸證據。後續迭代分別記錄結構檢查、流程對照及實際試稿，不能沿用舊版「通過」聲稱新能力已驗證。每個小迭代分別提交、打版本 tag，保留歷史版本，不引入其他人的完整技能或工程。
 
@@ -155,6 +155,7 @@ v0.0.9 保留 60 種人工流程走查的歷史紀錄，詳見 [走查紀錄](te
 | v0.0.15 | 行為驗證分離實際試稿、獨立評估與留出回歸 |
 
 | v0.0.16 | 封面預設主視覺生成＋程式精確排字；方法可設定、用途分開 |
+| v0.0.17 | 公眾號封面先顧橫圖構圖，方圖分主體版與標題版，不為方裁縮小畫面 |
 
 ## 方法參考
 
